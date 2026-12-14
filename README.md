@@ -8,3 +8,4 @@ TryHackMe room writeups and reports — hands-on ethical hacking practice, one r
 - [Defensive Security Intro](defensive-security-intro.md) — spotting an attack on FakeBank in a security dashboard, investigating it, and blocking the attacker. Completed 13 December 2026.
 - [Careers in Cyber](careers-in-cyber.md) — exploring the different cyber security roles and taking the careers quiz. Completed 14 December 2026.
 - [Inside a Computer System](inside-a-computer-system.md) — the main components of a computer and what happens during the boot process. Completed 14 December 2026.
+- [Operating Systems: Introduction](operating-systems-introduction.md) — what an operating system does, kernel space vs user space, and investigating a Linux machine. Completed 14 December 2026.
