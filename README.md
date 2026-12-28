@@ -13,3 +13,4 @@ TryHackMe room writeups and reports — hands-on ethical hacking practice, one r
 - [Data Representation](data-representation.md) — how computers represent colours and numbers with bits, and converting between binary, hexadecimal and decimal. Completed 22 December 2026.
 - [Data Encoding](data-encoding.md) — how computers encode characters, from ASCII to Unicode and UTF-8, UTF-16 and UTF-32. Completed 22 December 2026.
 - [What is Networking?](what-is-networking.md) — IP addresses, MAC addresses, MAC spoofing on a hotel Wi-Fi lab, and ping. Completed 23 December 2026.
+- [Intro to LAN](intro-to-lan.md) — LAN topologies, switches and routers, subnetting, ARP and DHCP. Completed 28 December 2026.
